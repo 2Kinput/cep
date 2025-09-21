@@ -1,0 +1,17 @@
+.topo{
+    background: transparent;
+    color: #0f172a;
+    padding: 12px 20px;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+}
+
+.topo h1{
+    margin: 0;
+    font-size: 18px;
+    font-weight: 600;
+    color: #0b1220;
+}
